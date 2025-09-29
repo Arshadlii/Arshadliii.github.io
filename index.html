@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arshad Ali | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="nav-logo">Arshad Ali.</a>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Search...">
+                <button id="searchButton">🔍</button>
+            </div>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="content-section hero-section">
+            <div class="hero-text">
+                <h1>Hi, I'm Arshad Ali</h1>
+                <p>A passionate Web Developer Studying in government engineering college wayanad, Kerala, specializing in the MEAN stack and robust back-end APIs.</p>
+                <a href="#projects" class="cta-button">View My Work</a>
+            </div>
+        </section>
+
+        <section id="about" class="content-section">
+            <h2>About Me</h2>
+            <p>I am a Computer Science undergraduate with hands-on experience developing web applications. My expertise is in the MEAN stack (MongoDB, Express.js, Angular, and Node.js), but I am also adept with PostgreSQL and Sequelize for relational data modeling. I am skilled at building dynamic, responsive user interfaces and have a strong passion for learning new technologies to contribute to impactful, real-world projects.</p>
+        </section>
+
+        <section id="projects" class="content-section">
+            <h2>My Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Campus Navigation System</h3>
+                    <p>Developed a system to help students and visitors easily locate buildings and facilities on campus. It features an interactive map with real-time location markers to improve on-campus mobility for both mobile and desktop users.</p>
+                </div>
+                <!-- <div class="project-card placeholder">
+                    <h3>Future Project</h3>
+                    <p>Your next amazing project will be displayed here. Keep building!</p>
+                </div> -->
+            </div>
+        </section>
+
+        <section id="contact" class="content-section">
+            <h2>Contact Me</h2>
+            <p>I'm open to new opportunities and collaborations. Feel free to get in touch!</p>
+            <a href="mailto:ranuarshad@gmail.com" class="cta-button">Email Me</a>
+             <a href="https://www.linkedin.com/in/arshad-ali-1565b8255?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" class="cta-button secondary">LinkedIn</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Arshad Ali. Designed with passion.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
