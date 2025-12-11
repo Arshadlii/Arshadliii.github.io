@@ -1,75 +1,282 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Arshad Ali | Portfolio</title>
+    <title>Arshad Ali | Full-Stack Developer</title>
+    <meta name="description" content="Portfolio of Arshad Ali, a Full-Stack Developer skilled in PEAN/MERN stack.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
 
-    <header>
-        <nav class="navbar">
-            <a href="#home" class="nav-logo">Arshad Ali.</a>
-            <ul class="nav-menu">
-                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
-                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
-                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Arshad<span class="highlight">.</span></a>
+            <div class="nav-controls">
+                <div class="search-container">
+                    <i class="fas fa-search search-icon"></i>
+                    <input type="text" id="search-input" placeholder="Search skills, projects...">
+                </div>
+                <button id="theme-toggle" aria-label="Toggle Dark Mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#contact" class="nav-link btn-primary">Contact Me</a></li>
             </ul>
-            <div class="search-container">
-                <input type="text" id="searchInput" placeholder="Search...">
-                <button id="searchButton">🔍</button>
-            </div>
-            <div class="hamburger">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </div>
-        </nav>
-    </header>
+        </div>
+    </nav>
 
     <main>
-        <section id="home" class="content-section hero-section">
-            <div class="hero-text">
-                <h1>Hi, I'm Arshad Ali</h1>
-                <p>A passionate Web Developer Studying in government engineering college wayanad, Kerala, specializing in the MEAN stack and robust back-end APIs.</p>
-                <a href="#projects" class="cta-button">View My Work</a>
-            </div>
-        </section>
-
-        <section id="about" class="content-section">
-            <h2>About Me</h2>
-            <p>I am a Computer Science undergraduate with hands-on experience developing web applications. My expertise is in the MEAN stack (MongoDB, Express.js, Angular, and Node.js), but I am also adept with PostgreSQL and Sequelize for relational data modeling. I am skilled at building dynamic, responsive user interfaces and have a strong passion for learning new technologies to contribute to impactful, real-world projects.</p>
-        </section>
-
-        <section id="projects" class="content-section">
-            <h2>My Projects</h2>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <h3>Campus Navigation System</h3>
-                    <p>Developed a system to help students and visitors easily locate buildings and facilities on campus. It features an interactive map with real-time location markers to improve on-campus mobility for both mobile and desktop users.</p>
+        <section id="hero" class="hero-section">
+            <div class="hero-content fade-in-up">
+                <span class="greeting">Hello, I'm</span>
+                <h1 class="hero-name">Arshad Ali</h1>
+                <h2 class="hero-role">Full-Stack Developer</h2>
+                <p class="hero-description">
+                    Aspiring Software Engineer skilled in full-stack development using the PEAN stack (PostgreSQL, Express, Angular, Node.js). Passionate about building scalable web applications and solving real-world problems.
+                </p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn btn-primary">View Work</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
                 </div>
-                <!-- <div class="project-card placeholder">
-                    <h3>Future Project</h3>
-                    <p>Your next amazing project will be displayed here. Keep building!</p>
-                </div> -->
+                <div class="social-links">
+                    <a href="https://github.com/Arshadlii" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/arshad-ali-1565b8255/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="mailto:ranuarshad@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="hero-visual fade-in-up delay-200">
+                <!-- Abstract conceptual visual using CSS -->
+                <div class="glow-blob"></div>
+                <div class="code-card">
+                    <div class="code-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <div class="code-content">
+                        <pre><code><span class="keyword">const</span> <span class="variable">developer</span> = {
+  <span class="property">name</span>: <span class="string">'Arshad Ali'</span>,
+  <span class="property">skills</span>: [<span class="string">'Angular'</span>, <span class="string">'Node.js'</span>, <span class="string">'PostgreSQL'</span>],
+  <span class="property">hardWorker</span>: <span class="boolean">true</span>,
+  <span class="function">hire</span>: <span class="keyword">function</span>() {
+    <span class="return">return</span> <span class="string">"Let's build something amazing!"</span>;
+  }
+};</code></pre>
+                    </div>
+                </div>
             </div>
         </section>
 
-        <section id="contact" class="content-section">
-            <h2>Contact Me</h2>
-            <p>I'm open to new opportunities and collaborations. Feel free to get in touch!</p>
-            <a href="mailto:ranuarshad@gmail.com" class="cta-button">Email Me</a>
-             <a href="https://www.linkedin.com/in/arshad-ali-1565b8255?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" class="cta-button secondary">LinkedIn</a>
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <div class="about-text search-target">
+                        <p>
+                            I am a B.Tech Computer Science student at <strong>Government Engineering College, Wayanad</strong> (2022–2026) with a CGPA of 7.43. 
+                            My journey in tech has been driven by a curiosity to understand how things work under the hood. 
+                            I specialize in the <strong>PEAN stack</strong> and have hands-on experience building REST APIs, managing databases, and creating responsive front-end interfaces.
+                        </p>
+                        <p>
+                            When I'm not coding, I'm exploring new technologies in Artificial Intelligence and Machine Learning.
+                        </p>
+                    </div>
+                </div>
+            </div>
         </section>
-    </main>
 
-    <footer>
-        <p>&copy; 2025 Arshad Ali. Designed with passion.</p>
-    </footer>
+        <section id="skills" class="section">
+            <div class="container">
+                <h2 class="section-title">Technical Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-category search-target">
+                        <h3 class="category-title"><i class="fas fa-code"></i> Languages</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">C</span>
+                            <span class="skill-tag">Java</span>
+                            <span class="skill-tag">PHP</span>
+                        </div>
+                    </div>
+                    <div class="skill-category search-target">
+                        <h3 class="category-title"><i class="fas fa-server"></i> Backend</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Node.js</span>
+                            <span class="skill-tag">Express.js</span>
+                            <span class="skill-tag">PostgreSQL</span>
+                            <span class="skill-tag">Sequelize ORM</span>
+                            <span class="skill-tag">JWT Authentication</span>
+                        </div>
+                    </div>
+                    <div class="skill-category search-target">
+                        <h3 class="category-title"><i class="fas fa-laptop-code"></i> Frontend</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Angular</span>
+                            <span class="skill-tag">React (Basic)</span>
+                            <span class="skill-tag">HTML5</span>
+                            <span class="skill-tag">CSS3</span>
+                            <span class="skill-tag">Bootstrap</span>
+                        </div>
+                    </div>
+                    <div class="skill-category search-target">
+                        <h3 class="category-title"><i class="fas fa-tools"></i> Tools</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Git & GitHub</span>
+                            <span class="skill-tag">VS Code</span>
+                            <span class="skill-tag">Postman</span>
+                            <span class="skill-tag">Linux Basics</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="projects-grid">
+                    <article class="project-card search-target">
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3 class="project-title">Task Manager Web App</h3>
+                                <div class="project-links">
+                                    <a href="#" class="icon-link"><i class="fab fa-github"></i></a>
+                                    <a href="#" class="icon-link"><i class="fas fa-external-link-alt"></i></a>
+                                </div>
+                            </div>
+                            <p class="project-tech">PEAN Stack: PostgreSQL, Express, Angular, Node.js</p>
+                            <p class="project-desc">
+                                A full-stack task management system with JWT authentication, task CRUD operations, PostgreSQL schema, Sequelize associations, and a responsive Angular UI.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="project-card search-target">
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3 class="project-title">Campus Navigation System</h3>
+                                <div class="project-links">
+                                    <a href="#" class="icon-link"><i class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                            <p class="project-tech">MERN Stack + Leaflet API</p>
+                            <p class="project-desc">
+                                Interactive map-based navigation system for locating rooms and buildings inside the campus. Features map routing and an admin panel built with the MERN stack.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="project-card search-target">
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3 class="project-title">Ward Connect</h3>
+                                <div class="project-links">
+                                    <a href="#" class="icon-link"><i class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                            <p class="project-tech">Digital Ward System</p>
+                            <p class="project-desc">
+                                Digitalizing ward-level services through multiple modules, backend APIs, dashboards, and PostgreSQL-based storage.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="section">
+            <div class="container">
+                <h2 class="section-title">Experience & Education</h2>
+                <div class="timeline">
+                    <div class="timeline-item search-target">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2024</span>
+                            <h3 class="timeline-title">PEAN Stack Developer Intern</h3>
+                            <h4 class="timeline-company">Wynd Technologies Pvt. Ltd., Kozhikode</h4>
+                            <p>
+                                Worked on building REST APIs using Express.js and Sequelize ORM. Implemented authentication flows, database schema modeling, and contributed to full-stack development tasks.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="timeline-item search-target">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2022 - 2026</span>
+                            <h3 class="timeline-title">B.Tech in Computer Science Engineering</h3>
+                            <h4 class="timeline-company">Government Engineering College, Wayanad</h4>
+                            <p>CGPA: 7.43</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="certifications" class="section">
+             <div class="container">
+                <h2 class="section-title">Certifications</h2>
+                <ul class="cert-list search-target">
+                    <li><i class="fas fa-certificate"></i> Introduction to Html beginner - Infosys</li>
+                    <li><i class="fas fa-certificate"></i> Introduction to Javascript beginner - Infosys</li>
+                    <li><i class="fas fa-certificate"></i> Introduction to Angular beginner - Infosys</li>
+                </ul>
+             </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="contact-wrapper">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <p class="contact-text">
+                        I'm currently looking for new opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!
+                    </p>
+                    <div class="contact-details search-target">
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+91 9778441481</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>ranuarshad@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Thrissur, Kerala - India</span>
+                        </div>
+                    </div>
+                    <a href="mailto:ranuarshad@gmail.com" class="btn btn-primary btn-large">Say Hello</a>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="container">
+                <p>&copy; 2025 Arshad Ali. Built with <i class="fas fa-heart"></i> and Code.</p>
+                <div class="footer-links">
+                    <a href="https://github.com/Arshadlii" target="_blank">GitHub</a>
+                    <a href="https://www.linkedin.com/in/arshad-ali-1565b8255/" target="_blank">LinkedIn</a>
+                </div>
+            </div>
+        </footer>
+    </main>
 
     <script src="script.js"></script>
 </body>
