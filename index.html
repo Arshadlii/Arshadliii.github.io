@@ -1,283 +1,486 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Arshad Ali | Full-Stack Developer</title>
-    <meta name="description" content="Portfolio of Arshad Ali, a Full-Stack Developer skilled in PEAN/MERN stack.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arshad Ali — Java Full-Stack Developer</title>
+  <meta name="description" content="Arshad Ali — Java Full-Stack Developer building practical web applications with Java, Angular, Node.js and PostgreSQL.">
+  <meta name="theme-color" content="#090b12">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <div class="cursor-dot"></div>
-    <div class="cursor-outline"></div>
+  <div class="site-noise" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <div class="cursor-label" aria-hidden="true">VIEW</div>
+  <div class="mouse-glow" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="#" class="logo">Arshad<span class="highlight">.</span></a>
-            <div class="nav-controls">
-                <div class="search-container">
-                    <i class="fas fa-search search-icon"></i>
-                    <input type="text" id="search-input" placeholder="Search skills, projects...">
-                </div>
-                <button id="theme-toggle" aria-label="Toggle Dark Mode">
-                    <i class="fas fa-moon"></i>
-                </button>
-                <div class="hamburger">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </div>
-            </div>
-            <ul class="nav-links">
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#skills" class="nav-link">Skills</a></li>
-                <li><a href="#projects" class="nav-link">Projects</a></li>
-                <li><a href="#experience" class="nav-link">Experience</a></li>
-                <li><a href="#contact" class="nav-link btn-primary">Contact Me</a></li>
-            </ul>
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#top" class="brand magnetic" data-cursor="home">
+        <span class="brand-mark">{A}</span>
+        <span>ARSHAD<span class="brand-dot">.</span></span>
+      </a>
+
+      <div class="nav-right">
+        <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+          <a href="#about" class="nav-link">About</a>
+          <a href="#skills" class="nav-link">Stack</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#experience" class="nav-link">Journey</a>
+          <a href="#contact" class="nav-link nav-cta magnetic">Let's Talk <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </nav>
+
+        <button class="icon-btn magnetic" id="theme-toggle" type="button" aria-label="Toggle color theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <button class="hamburger magnetic" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-orb orb-a" aria-hidden="true"></div>
+      <div class="hero-orb orb-b" aria-hidden="true"></div>
+
+      <div class="container hero-layout">
+        <div class="hero-copy reveal">
+          <div class="availability-pill">
+            <span class="status-dot"></span>
+            Open to Java / Full-Stack opportunities
+          </div>
+
+          <p class="eyebrow">SOFTWARE ENGINEER · KERALA, INDIA</p>
+          <h1 class="hero-title">
+            I build
+            <span class="hero-title-accent">web experiences</span>
+            that feel alive.
+          </h1>
+
+          <p class="hero-subtitle">
+            I'm <strong>Arshad Ali</strong> — a Computer Science graduate focused on
+            Java Full-Stack development, with hands-on experience in Angular,
+            Node.js, Express.js and PostgreSQL.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary magnetic" data-cursor="explore">
+              Explore my work
+              <span class="btn-icon"><i class="fa-solid fa-arrow-down"></i></span>
+            </a>
+            <a href="#contact" class="btn btn-ghost magnetic" data-cursor="hello">
+              Start a conversation
+              <span class="btn-icon"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <a class="social-pill magnetic" href="https://github.com/Arshadlii" target="_blank" rel="noreferrer">
+              <i class="fa-brands fa-github"></i>
+              <span>GitHub</span>
+            </a>
+            <a class="social-pill magnetic" href="https://www.linkedin.com/in/arshad-ali-1565b8255/" target="_blank" rel="noreferrer">
+              <i class="fa-brands fa-linkedin-in"></i>
+              <span>LinkedIn</span>
+            </a>
+            <a class="social-pill magnetic" href="mailto:ranuarshad@gmail.com">
+              <i class="fa-solid fa-envelope"></i>
+              <span>Email</span>
+            </a>
+          </div>
         </div>
-    </nav>
 
-    <main>
-        <section id="hero" class="hero-section">
-            <div class="hero-content fade-in-up">
-                <span class="greeting">Hello, I'm</span>
-                <h1 class="hero-name">Arshad Ali</h1>
-                <h2 class="hero-role">Full-Stack Developer</h2>
-                <p class="hero-description">
-                    Aspiring Software Engineer skilled in full-stack development using the PEAN stack (PostgreSQL, Express, Angular, Node.js). Passionate about building scalable web applications and solving real-world problems.
-                </p>
-                <div class="hero-btns">
-                    <a href="#projects" class="btn btn-primary">View Work</a>
-                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
-                </div>
-                <div class="social-links">
-                    <a href="https://github.com/Arshadlii" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                    <a href="https://www.linkedin.com/in/arshad-ali-1565b8255/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                    <a href="mailto:ranuarshad@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
-                </div>
+        <div class="hero-stage reveal reveal-delay" id="hero-stage">
+          <div class="stage-caption">
+            <span>01</span>
+            <span>BUILD / SHIP / REPEAT</span>
+          </div>
+
+          <div class="terminal-card tilt-card" data-cursor="inspect">
+            <div class="window-bar">
+              <div class="window-dots">
+                <span class="wdot w-red"></span>
+                <span class="wdot w-yellow"></span>
+                <span class="wdot w-green"></span>
+              </div>
+              <span class="window-title">developer.java</span>
+              <span class="window-state"><i class="fa-solid fa-circle"></i> live</span>
             </div>
-            <div class="hero-visual fade-in-up delay-200">
-                <!-- Abstract conceptual visual using CSS -->
-                <div class="glow-blob"></div>
-                <div class="code-card">
-                    <div class="code-header">
-                        <span class="dot red"></span>
-                        <span class="dot yellow"></span>
-                        <span class="dot green"></span>
-                    </div>
-                    <div class="code-content">
-                        <pre><code><span class="keyword">const</span> <span class="variable">developer</span> = {
-  <span class="property">name</span>: <span class="string">'Arshad Ali'</span>,
-  <span class="property">skills</span>: [<span class="string">'Angular'</span>, <span class="string">'Node.js'</span>, <span class="string">'PostgreSQL'</span>],
-  <span class="property">hardWorker</span>: <span class="boolean">true</span>,
-  <span class="function">hire</span>: <span class="keyword">function</span>() {
-    <span class="return">return</span> <span class="string">"Let's build something amazing!"</span>;
-  }
-};</code></pre>
-                    </div>
-                </div>
+
+            <div class="terminal-body">
+              <div class="line-no">01</div><div class="code-line"><span class="kw">public</span> <span class="kw">class</span> <span class="cls">Arshad</span> {</div>
+              <div class="line-no">02</div><div class="code-line indent"><span class="kw">private</span> String focus = <span class="str">"full-stack"</span>;</div>
+              <div class="line-no">03</div><div class="code-line indent"><span class="kw">private</span> String backend = <span class="str">"Java + APIs"</span>;</div>
+              <div class="line-no">04</div><div class="code-line indent"><span class="kw">private</span> String frontend = <span class="str">"Angular"</span>;</div>
+              <div class="line-no">05</div><div class="code-line indent"><span class="kw">private</span> String data = <span class="str">"PostgreSQL"</span>;</div>
+              <div class="line-no">06</div><div class="code-line"></div>
+              <div class="line-no">07</div><div class="code-line indent"><span class="ann">@Override</span></div>
+              <div class="line-no">08</div><div class="code-line indent"><span class="kw">public</span> <span class="type">String</span> <span class="fn">build</span>() {</div>
+              <div class="line-no">09</div><div class="code-line indent2"><span class="kw">return</span> <span class="str">"ideas → products"</span>;</div>
+              <div class="line-no">10</div><div class="code-line indent">}</div>
+              <div class="line-no">11</div><div class="code-line">}</div>
+              <div class="terminal-caret"></div>
             </div>
-        </section>
 
-        <section id="about" class="section">
-            <div class="container">
-                <h2 class="section-title">About Me</h2>
-                <div class="about-content">
-                    <div class="about-text search-target">
-                        <p>
-                            I am a B.Tech Computer Science student at <strong>Government Engineering College, Wayanad</strong> (2022–2026) with a CGPA of 7.43. 
-                            My journey in tech has been driven by a curiosity to understand how things work under the hood. 
-                            I specialize in the <strong>PEAN stack</strong> and have hands-on experience building REST APIs, managing databases, and creating responsive front-end interfaces.
-                        </p>
-                        <p>
-                            When I'm not coding, I'm exploring new technologies in Artificial Intelligence and Machine Learning.
-                        </p>
-                    </div>
-                </div>
+            <div class="terminal-footer">
+              <span><i class="fa-solid fa-code"></i> Java</span>
+              <span><i class="fa-solid fa-layer-group"></i> Full Stack</span>
+              <span><i class="fa-solid fa-database"></i> SQL</span>
             </div>
-        </section>
+          </div>
 
-        <section id="skills" class="section">
-            <div class="container">
-                <h2 class="section-title">Technical Skills</h2>
-                <div class="skills-grid">
-                    <div class="skill-category search-target">
-                        <h3 class="category-title"><i class="fas fa-code"></i> Languages</h3>
-                        <div class="skill-tags">
-                            <span class="skill-tag">JavaScript</span>
-                            <span class="skill-tag">Python</span>
-                            <span class="skill-tag">C</span>
-                            <span class="skill-tag">Java</span>
-                            <span class="skill-tag">PHP</span>
-                        </div>
-                    </div>
-                    <div class="skill-category search-target">
-                        <h3 class="category-title"><i class="fas fa-server"></i> Backend</h3>
-                        <div class="skill-tags">
-                            <span class="skill-tag">Node.js</span>
-                            <span class="skill-tag">Express.js</span>
-                            <span class="skill-tag">PostgreSQL</span>
-                            <span class="skill-tag">Sequelize ORM</span>
-                            <span class="skill-tag">JWT Authentication</span>
-                        </div>
-                    </div>
-                    <div class="skill-category search-target">
-                        <h3 class="category-title"><i class="fas fa-laptop-code"></i> Frontend</h3>
-                        <div class="skill-tags">
-                            <span class="skill-tag">Angular</span>
-                            <span class="skill-tag">React (Basic)</span>
-                            <span class="skill-tag">HTML5</span>
-                            <span class="skill-tag">CSS3</span>
-                            <span class="skill-tag">Bootstrap</span>
-                        </div>
-                    </div>
-                    <div class="skill-category search-target">
-                        <h3 class="category-title"><i class="fas fa-tools"></i> Tools</h3>
-                        <div class="skill-tags">
-                            <span class="skill-tag">Git & GitHub</span>
-                            <span class="skill-tag">VS Code</span>
-                            <span class="skill-tag">Postman</span>
-                            <span class="skill-tag">Linux Basics</span>
-                        </div>
-                    </div>
-                </div>
+          <div class="floating-card floating-card-one">
+            <span class="mini-icon"><i class="fa-brands fa-java"></i></span>
+            <div><strong>Java</strong><small>Primary focus</small></div>
+          </div>
+
+          <div class="floating-card floating-card-two">
+            <span class="mini-icon"><i class="fa-solid fa-bolt"></i></span>
+            <div><strong>REST APIs</strong><small>Build & integrate</small></div>
+          </div>
+
+          <div class="orbit orbit-one" aria-hidden="true"></div>
+          <div class="orbit orbit-two" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About">
+        <span>SCROLL TO DISCOVER</span>
+        <i class="fa-solid fa-arrow-down"></i>
+      </a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">02 / ABOUT</p>
+          <h2>Curious by nature.<br><span>Practical by design.</span></h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p class="lead">
+              I enjoy taking a problem, breaking it into smaller pieces, and turning
+              those pieces into software that people can actually use.
+            </p>
+            <p>
+              My strongest hands-on work has been around web application development:
+              REST APIs, authentication, database design, responsive frontends and
+              integrating the pieces into one usable product.
+            </p>
+            <p>
+              I’m currently sharpening my Java Full-Stack skills and expanding into
+              Spring Boot while continuing to build with Angular and PostgreSQL.
+            </p>
+            <div class="about-actions">
+              <a href="#contact" class="text-link magnetic">Let's build something <i class="fa-solid fa-arrow-right"></i></a>
+              <span class="mono-note">// turning curiosity into code</span>
             </div>
-        </section>
+          </div>
 
-        <section id="projects" class="section">
-            <div class="container">
-                <h2 class="section-title">Featured Projects</h2>
-                <div class="projects-grid">
-                    <article class="project-card search-target">
-                        <div class="project-content">
-                            <div class="project-header">
-                                <h3 class="project-title">Task Manager Web App</h3>
-                                <div class="project-links">
-                                    <a href="#" class="icon-link"><i class="fab fa-github"></i></a>
-                                    <a href="#" class="icon-link"><i class="fas fa-external-link-alt"></i></a>
-                                </div>
-                            </div>
-                            <p class="project-tech">PEAN Stack: PostgreSQL, Express, Angular, Node.js</p>
-                            <p class="project-desc">
-                                A full-stack task management system with JWT authentication, task CRUD operations, PostgreSQL schema, Sequelize associations, and a responsive Angular UI.
-                            </p>
-                        </div>
-                    </article>
-
-                    <article class="project-card search-target">
-                        <div class="project-content">
-                            <div class="project-header">
-                                <h3 class="project-title">Campus Navigation System</h3>
-                                <div class="project-links">
-                                    <a href="#" class="icon-link"><i class="fab fa-github"></i></a>
-                                </div>
-                            </div>
-                            <p class="project-tech">MERN Stack + Leaflet API</p>
-                            <p class="project-desc">
-                                Interactive map-based navigation system for locating rooms and buildings inside the campus. Features map routing and an admin panel built with the MERN stack.
-                            </p>
-                        </div>
-                    </article>
-
-                    <article class="project-card search-target">
-                        <div class="project-content">
-                            <div class="project-header">
-                                <h3 class="project-title">Ward Connect</h3>
-                                <div class="project-links">
-                                    <a href="#" class="icon-link"><i class="fab fa-github"></i></a>
-                                </div>
-                            </div>
-                            <p class="project-tech">Digital Ward System</p>
-                            <p class="project-desc">
-                                Digitalizing ward-level services through multiple modules, backend APIs, dashboards, and PostgreSQL-based storage.
-                            </p>
-                        </div>
-                    </article>
-                </div>
+          <div class="about-side reveal reveal-delay">
+            <div class="fact-card tilt-card">
+              <div class="fact-top"><span>BASE</span><i class="fa-solid fa-location-dot"></i></div>
+              <strong>Thrissur, Kerala</strong>
+              <span>India</span>
             </div>
-        </section>
-
-        <section id="experience" class="section">
-            <div class="container">
-                <h2 class="section-title">Experience & Education</h2>
-                <div class="timeline">
-                    <div class="timeline-item search-target">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content">
-                            <span class="timeline-date">2024</span>
-                            <h3 class="timeline-title">PEAN Stack Developer Intern</h3>
-                            <h4 class="timeline-company">Wynd Technologies Pvt. Ltd., Kozhikode</h4>
-                            <p>
-                                Worked on building REST APIs using Express.js and Sequelize ORM. Implemented authentication flows, database schema modeling, and contributed to full-stack development tasks.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="timeline-item search-target">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content">
-                            <span class="timeline-date">2022 - 2026</span>
-                            <h3 class="timeline-title">B.Tech in Computer Science Engineering</h3>
-                            <h4 class="timeline-company">Government Engineering College, Wayanad</h4>
-                            <p>CGPA: 7.43</p>
-                        </div>
-                    </div>
-                </div>
+            <div class="fact-card tilt-card">
+              <div class="fact-top"><span>EDUCATION</span><i class="fa-solid fa-graduation-cap"></i></div>
+              <strong>B.Tech CSE</strong>
+              <span>Government Engineering College, Wayanad</span>
             </div>
-        </section>
-
-        <section id="certifications" class="section">
-             <div class="container">
-                <h2 class="section-title">Certifications</h2>
-                <ul class="cert-list search-target">
-                    <li><i class="fas fa-certificate"></i> Introduction to Html beginner - Infosys</li>
-                    <li><i class="fas fa-certificate"></i> Introduction to Javascript beginner - Infosys</li>
-                    <li><i class="fas fa-certificate"></i> Introduction to Angular beginner - Infosys</li>
-                </ul>
-             </div>
-        </section>
-
-        <section id="contact" class="section">
-            <div class="container">
-                <div class="contact-wrapper">
-                    <h2 class="section-title">Get In Touch</h2>
-                    <p class="contact-text">
-                        I'm currently looking for new opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!
-                    </p>
-                    <div class="contact-details search-target">
-                        <div class="contact-item">
-                            <i class="fas fa-phone"></i>
-                            <span>+91 9778441481</span>
-                        </div>
-                        <div class="contact-item">
-                            <i class="fas fa-envelope"></i>
-                            <span>ranuarshad@gmail.com</span>
-                        </div>
-                        <div class="contact-item">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <span>Thrissur, Kerala - India</span>
-                        </div>
-                    </div>
-                    <a href="mailto:ranuarshad@gmail.com" class="btn btn-primary btn-large">Say Hello</a>
-                </div>
+            <div class="fact-card tilt-card">
+              <div class="fact-top"><span>WORK STYLE</span><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+              <strong>Learn → Build → Refine</strong>
+              <span>Always iterating</span>
             </div>
-        </section>
+          </div>
+        </div>
+      </div>
+    </section>
 
-        <footer>
-            <div class="container">
-                <p>&copy; 2025 Arshad Ali. Built with <i class="fas fa-heart"></i> and Code.</p>
-                <div class="footer-links">
-                    <a href="https://github.com/Arshadlii" target="_blank">GitHub</a>
-                    <a href="https://www.linkedin.com/in/arshad-ali-1565b8255/" target="_blank">LinkedIn</a>
-                </div>
+    <!-- MARQUEE -->
+    <section class="marquee-section" aria-label="Technology marquee">
+      <div class="marquee-track">
+        <span>JAVA</span><i>✦</i><span>SPRING BOOT</span><i>✦</i><span>ANGULAR</span><i>✦</i>
+        <span>NODE.JS</span><i>✦</i><span>POSTGRESQL</span><i>✦</i><span>REST APIs</span><i>✦</i>
+        <span>GIT</span><i>✦</i><span>JAVA</span><i>✦</i><span>SPRING BOOT</span><i>✦</i>
+        <span>ANGULAR</span><i>✦</i><span>NODE.JS</span><i>✦</i><span>POSTGRESQL</span><i>✦</i>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-head split-head reveal">
+          <div>
+            <p class="eyebrow">03 / STACK</p>
+            <h2>Tools I use to<br><span>turn ideas into software.</span></h2>
+          </div>
+          <p class="section-note">A focused stack with room to grow.</p>
+        </div>
+
+        <div class="skills-canvas">
+          <div class="skill-column reveal">
+            <div class="skill-label"><span>01</span> CORE</div>
+            <div class="skill-list">
+              <div class="skill-row magnetic"><span>Java</span><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+              <div class="skill-row magnetic"><span>JavaScript</span><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+              <div class="skill-row magnetic"><span>SQL</span><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+              <div class="skill-row magnetic"><span>Python</span><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
             </div>
-        </footer>
-    </main>
+          </div>
 
-    <script src="script.js"></script>
+          <div class="skill-column reveal reveal-delay">
+            <div class="skill-label"><span>02</span> FRONTEND</div>
+            <div class="skill-list">
+              <div class="skill-row magnetic"><span>Angular</span><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+              <div class="skill-row magnetic"><span>HTML5 / CSS3</span><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+              <div class="skill-row magnetic"><span>Bootstrap</span><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+              <div class="skill-row magnetic"><span>React · Basic</span><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+            </div>
+          </div>
+
+          <div class="skill-column reveal reveal-delay-2">
+            <div class="skill-label"><span>03</span> BACKEND / DATA</div>
+            <div class="skill-list">
+              <div class="skill-row magnetic"><span>Spring Boot · Learning</span><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+              <div class="skill-row magnetic"><span>Node.js / Express</span><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+              <div class="skill-row magnetic"><span>PostgreSQL</span><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+              <div class="skill-row magnetic"><span>Sequelize / JWT</span><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-head split-head reveal">
+          <div>
+            <p class="eyebrow">04 / SELECTED WORK</p>
+            <h2>Projects with a<br><span>reason to exist.</span></h2>
+          </div>
+          <p class="section-note">Not just demos — each one solves a concrete problem.</p>
+        </div>
+
+        <div class="projects-stack">
+          <article class="project-feature reveal">
+            <div class="project-number">01</div>
+            <div class="project-main">
+              <div class="project-kicker">LIVE WEB APP · PEAN STACK</div>
+              <h3>Task Manager</h3>
+              <p class="project-summary">
+                A complete task management platform with authentication, CRUD workflows,
+                task priority, status, due dates and a responsive Angular interface.
+              </p>
+              <div class="project-tags">
+                <span>Angular</span><span>Node.js</span><span>Express</span><span>PostgreSQL</span><span>Sequelize</span><span>JWT</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://task-manager-sooty-omega.vercel.app/login" target="_blank" rel="noreferrer" class="project-link magnetic">
+                  Live project <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+                <a href="https://github.com/Arshadlii" target="_blank" rel="noreferrer" class="project-link muted magnetic">
+                  GitHub <i class="fa-brands fa-github"></i>
+                </a>
+              </div>
+            </div>
+            <div class="project-art art-task" aria-hidden="true">
+              <div class="mini-window">
+                <div class="mini-window-top"><span></span><span></span><span></span></div>
+                <div class="mini-chart">
+                  <span style="height:34%"></span><span style="height:55%"></span><span style="height:42%"></span><span style="height:72%"></span><span style="height:62%"></span><span style="height:84%"></span><span style="height:70%"></span>
+                </div>
+                <div class="mini-lines"><i></i><i></i><i></i></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-feature reverse reveal">
+            <div class="project-number">02</div>
+            <div class="project-main">
+              <div class="project-kicker">COLLEGE PROJECT · MERN + LEAFLET</div>
+              <h3>Campus Navigation</h3>
+              <p class="project-summary">
+                An interactive campus navigation system designed to make finding buildings
+                and rooms easier with map-based, location-aware navigation.
+              </p>
+              <div class="project-tags">
+                <span>React</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>Leaflet</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/Arshadlii" target="_blank" rel="noreferrer" class="project-link muted magnetic">
+                  View repository <i class="fa-brands fa-github"></i>
+                </a>
+              </div>
+            </div>
+            <div class="project-art art-map" aria-hidden="true">
+              <div class="map-grid"></div>
+              <span class="map-route route-a"></span>
+              <span class="map-route route-b"></span>
+              <span class="map-point point-a"></span>
+              <span class="map-point point-b"></span>
+              <span class="map-point point-c"></span>
+              <div class="map-pin"><i class="fa-solid fa-location-dot"></i></div>
+            </div>
+          </article>
+
+          <article class="project-feature reveal">
+            <div class="project-number">03</div>
+            <div class="project-main">
+              <div class="project-kicker">IN PROGRESS · DIGITAL PLATFORM</div>
+              <h3>WardConnect</h3>
+              <p class="project-summary">
+                A multi-module digital ward platform connecting community services,
+                local commerce, education, health, civic requests and dashboards.
+              </p>
+              <div class="project-tags">
+                <span>Angular</span><span>Node.js</span><span>PostgreSQL</span><span>Sequelize</span><span>REST APIs</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/hariprasadvi/ward-connect.git" target="_blank" rel="noreferrer" class="project-link muted magnetic">
+                  Project repository <i class="fa-brands fa-github"></i>
+                </a>
+              </div>
+            </div>
+            <div class="project-art art-ward" aria-hidden="true">
+              <div class="ward-node n1"></div>
+              <div class="ward-node n2"></div>
+              <div class="ward-node n3"></div>
+              <div class="ward-node n4"></div>
+              <div class="ward-line l1"></div>
+              <div class="ward-line l2"></div>
+              <div class="ward-line l3"></div>
+              <div class="ward-core"><i class="fa-solid fa-link"></i></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section class="section journey-section" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">05 / JOURNEY</p>
+          <h2>A few steps that shaped<br><span>how I build.</span></h2>
+        </div>
+
+        <div class="journey-grid">
+          <div class="journey-line" aria-hidden="true"></div>
+
+          <article class="journey-item reveal">
+            <div class="journey-marker">NOW</div>
+            <div class="journey-content">
+              <p class="journey-date">2026 — PRESENT</p>
+              <h3>Java Full-Stack Training</h3>
+              <p>Deepening Java, SQL and full-stack development while expanding into modern backend architecture and Spring Boot.</p>
+            </div>
+          </article>
+
+          <article class="journey-item reveal reveal-delay">
+            <div class="journey-marker">01</div>
+            <div class="journey-content">
+              <p class="journey-date">2024</p>
+              <h3>PEAN Stack Internship</h3>
+              <p>Worked with Express.js, Sequelize and REST APIs at Wynd Technologies Pvt. Ltd., Kozhikode.</p>
+            </div>
+          </article>
+
+          <article class="journey-item reveal reveal-delay-2">
+            <div class="journey-marker">B.TECH</div>
+            <div class="journey-content">
+              <p class="journey-date">2022 — 2026</p>
+              <h3>Computer Science & Engineering</h3>
+              <p>Government Engineering College, Wayanad · CGPA 7.43</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section class="section cert-section" id="certifications">
+      <div class="container">
+        <div class="section-head split-head reveal">
+          <div>
+            <p class="eyebrow">06 / LEARNING</p>
+            <h2>Proof of <span>progress.</span></h2>
+          </div>
+          <p class="section-note">Small milestones that support the bigger journey.</p>
+        </div>
+
+        <div class="cert-grid">
+          <div class="cert-card reveal tilt-card"><span class="cert-index">01</span><i class="fa-solid fa-code"></i><h3>Introduction to HTML — Beginner</h3><p>Infosys</p></div>
+          <div class="cert-card reveal reveal-delay tilt-card"><span class="cert-index">02</span><i class="fa-brands fa-js"></i><h3>Introduction to JavaScript — Beginner</h3><p>Infosys</p></div>
+          <div class="cert-card reveal reveal-delay-2 tilt-card"><span class="cert-index">03</span><i class="fa-brands fa-angular"></i><h3>Introduction to Angular — Beginner</h3><p>Infosys</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <div class="contact-orb" aria-hidden="true"></div>
+          <div class="contact-content">
+            <p class="eyebrow">07 / CONTACT</p>
+            <h2>Have a problem<br><span>worth building for?</span></h2>
+            <p>
+              I’m actively looking for Java / Full-Stack opportunities and meaningful
+              projects where I can learn quickly, contribute, and keep improving.
+            </p>
+            <div class="contact-actions">
+              <a class="btn btn-primary magnetic" href="mailto:ranuarshad@gmail.com">
+                Say hello
+                <span class="btn-icon"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+              </a>
+              <a class="btn btn-outline magnetic" href="https://www.linkedin.com/in/arshad-aali/" target="_blank" rel="noreferrer">
+                Connect on LinkedIn
+                <span class="btn-icon"><i class="fa-brands fa-linkedin-in"></i></span>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-code">
+            <span>GET</span>
+            <strong>/hello/arshad</strong>
+            <small>200 OK · Let's build.</small>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Arshad Ali. Crafted with code.</p>
+      <div class="footer-links">
+        <a href="https://github.com/Arshadlii" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/arshad-aali/" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="mailto:ranuarshad@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" class="back-to-top magnetic" type="button" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
 </body>
 </html>
