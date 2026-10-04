@@ -1,192 +1,617 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en" data-theme="dark">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ARSHAD.OS — Arshad Ali</title>
-  <meta name="description" content="Arshad Ali — Java Full-Stack Developer building practical web applications with Java, Angular, Node.js and PostgreSQL.">
-  <meta name="theme-color" content="#05070a">
-  <meta property="og:title" content="ARSHAD.OS — Arshad Ali">
-  <meta property="og:description" content="Java Full-Stack Developer building practical web applications.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://arshadlii.github.io/">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <div class="grain" aria-hidden="true"></div>
-  <div class="boot-overlay" id="boot-overlay" aria-hidden="true">
-    <div class="boot-terminal">
-      <div class="boot-top"><span>ARSHAD.OS</span><span>v3.0</span></div>
-      <div class="boot-lines" id="boot-lines"></div>
-      <div class="boot-bar"><span id="boot-fill"></span></div>
-      <div class="boot-ready" id="boot-ready">SYSTEM READY</div>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ARSHAD.OS — Arshad Ali</title>
+    <meta
+      name="description"
+      content="Arshad Ali — Java Full-Stack Developer building practical web applications with Java, Angular, Node.js and PostgreSQL."
+    />
+    <meta name="theme-color" content="#05070a" />
+    <meta property="og:title" content="ARSHAD.OS — Arshad Ali" />
+    <meta
+      property="og:description"
+      content="Java Full-Stack Developer building practical web applications."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://arshadlii.github.io/" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="boot-overlay" id="boot-overlay" aria-hidden="true">
+      <div class="boot-terminal">
+        <div class="boot-top"><span>ARSHAD.OS</span><span>v3.0</span></div>
+        <div class="boot-lines" id="boot-lines"></div>
+        <div class="boot-bar"><span id="boot-fill"></span></div>
+        <div class="boot-ready" id="boot-ready">SYSTEM READY</div>
+      </div>
     </div>
-  </div>
 
-  <div class="cursor-dot"></div><div class="cursor-ring"></div><div class="cursor-chip" id="cursor-chip">OPEN</div><div class="cursor-light"></div>
-  <div class="progress-line" id="progress-line"></div>
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+    <div class="cursor-chip" id="cursor-chip">OPEN</div>
+    <div class="cursor-light"></div>
+    <div class="progress-line" id="progress-line"></div>
 
-  <header class="topbar" id="topbar">
-    <a class="os-brand magnetic" href="#home" aria-label="Arshad home">
-      <span class="os-symbol">A<span>/</span></span>
-      <span><b>ARSHAD</b><small>.OS</small></span>
-    </a>
-    <nav class="topnav" id="topnav" aria-label="Primary">
-      <a href="#home">HOME</a><a href="#about">ABOUT</a><a href="#stack">STACK</a><a href="#projects">WORK</a><a href="#journey">JOURNEY</a><a href="#contact">CONTACT</a>
-    </nav>
-    <div class="top-actions">
-      <button class="command-btn magnetic" id="command-open" type="button" aria-label="Open command palette"><span>⌘ K</span></button>
-      <button class="theme-btn magnetic" id="theme-toggle" type="button" aria-label="Toggle theme"><i class="fa-solid fa-moon"></i></button>
-      <button class="menu-btn magnetic" id="menu-btn" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <header class="topbar" id="topbar">
+      <a class="os-brand magnetic" href="#home" aria-label="Arshad home">
+        <span class="os-symbol">A<span>/</span></span>
+        <span><b>ARSHAD</b><small>.OS</small></span>
+      </a>
+      <nav class="topnav" id="topnav" aria-label="Primary">
+        <a href="#home">HOME</a><a href="#about">ABOUT</a
+        ><a href="#stack">STACK</a><a href="#projects">WORK</a
+        ><a href="#journey">JOURNEY</a><a href="#contact">CONTACT</a>
+      </nav>
+      <div class="top-actions">
+        <button
+          class="command-btn magnetic"
+          id="command-open"
+          type="button"
+          aria-label="Open command palette"
+        >
+          <span>⌘ K</span>
+        </button>
+        <button
+          class="theme-btn magnetic"
+          id="theme-toggle"
+          type="button"
+          aria-label="Toggle theme"
+        >
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <button
+          class="menu-btn magnetic"
+          id="menu-btn"
+          type="button"
+          aria-label="Open navigation"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="home screen" id="home">
+        <div class="home-scan" aria-hidden="true"></div>
+        <div class="home-grid" aria-hidden="true"></div>
+        <div class="container home-inner">
+          <div class="system-label">
+            <span class="live-dot"></span>SYSTEM ONLINE<span
+              class="system-separator"
+              >/</span
+            >OPEN TO WORK
+          </div>
+          <div class="home-grid-layout">
+            <div class="home-copy reveal">
+              <p class="mono-eyebrow">USER: ARSHAD ALI</p>
+              <h1>JAVA<span>FULL-STACK</span>DEVELOPER.</h1>
+              <p class="home-intro">
+                I build practical web applications with clean backend logic,
+                useful interfaces and databases that actually make sense.
+              </p>
+              <div class="home-actions">
+                <a
+                  class="boot-btn magnetic"
+                  href="#projects"
+                  data-cursor="explore"
+                  ><span class="boot-btn-key">01</span>EXPLORE WORK<i
+                    class="fa-solid fa-arrow-right"
+                  ></i
+                ></a>
+                <a
+                  class="ghost-btn magnetic"
+                  href="#contact"
+                  data-cursor="hello"
+                  >CONTACT<i class="fa-solid fa-arrow-up-right-from-square"></i
+                ></a>
+              </div>
+              <div class="home-links">
+                <a
+                  href="https://github.com/Arshadlii"
+                  target="_blank"
+                  rel="noreferrer"
+                  class="inline-link magnetic"
+                  ><i class="fa-brands fa-github"></i>GITHUB</a
+                >
+                <a
+                  href="https://www.linkedin.com/in/arshad-ali-1565b8255/"
+                  target="_blank"
+                  rel="noreferrer"
+                  class="inline-link magnetic"
+                  ><i class="fa-brands fa-linkedin-in"></i>LINKEDIN</a
+                >
+                <a
+                  href="mailto:ranuarshad@gmail.com"
+                  class="inline-link magnetic"
+                  ><i class="fa-solid fa-envelope"></i>EMAIL</a
+                >
+              </div>
+            </div>
+
+            <div class="system-console reveal reveal-delay" id="console">
+              <div class="console-head">
+                <div class="console-tabs">
+                  <span class="active">ARSHAD.OS</span><span>STATUS</span>
+                </div>
+                <div class="console-time" id="console-time">--:--:--</div>
+              </div>
+              <div class="console-main">
+                <p class="console-command"><span>$</span> system --status</p>
+                <div class="status-block">
+                  <div class="status-row">
+                    <span class="label">ROLE</span
+                    ><strong>JAVA FULL-STACK</strong>
+                  </div>
+                  <div class="status-row">
+                    <span class="label">LOCATION</span
+                    ><strong>KERALA, INDIA</strong>
+                  </div>
+                  <div class="status-row">
+                    <span class="label">FOCUS</span
+                    ><strong>JAVA · APIs · SQL</strong>
+                  </div>
+                </div>
+                <p class="console-command"><span>$</span> stack --active</p>
+                <div class="meter-list">
+                  <div class="meter-row">
+                    <span>JAVA</span>
+                    <div class="meter"><i style="width: 88%"></i></div>
+                    <b>88</b>
+                  </div>
+                  <div class="meter-row">
+                    <span>ANGULAR</span>
+                    <div class="meter"><i style="width: 82%"></i></div>
+                    <b>82</b>
+                  </div>
+                  <div class="meter-row">
+                    <span>POSTGRESQL</span>
+                    <div class="meter"><i style="width: 84%"></i></div>
+                    <b>84</b>
+                  </div>
+                  <div class="meter-row">
+                    <span>NODE.JS</span>
+                    <div class="meter"><i style="width: 80%"></i></div>
+                    <b>80</b>
+                  </div>
+                </div>
+                <p class="console-command"><span>$</span> build --message</p>
+                <div class="console-message">
+                  <span class="cursor-block"></span> ideas → working software
+                </div>
+              </div>
+              <div class="console-footer">
+                <span>03 PROJECTS</span><span>01 INTERNSHIP</span
+                ><span>B.TECH CSE</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <a href="#about" class="scroll-marker magnetic"
+          ><span>SCROLL</span><i class="fa-solid fa-arrow-down"></i
+        ></a>
+      </section>
+
+      <section class="screen section" id="about">
+        <div class="container">
+          <div class="section-code reveal">SYS/02 — IDENTITY</div>
+          <div class="section-title-row reveal">
+            <h2>NOT JUST<br /><span>A DEVELOPER.</span></h2>
+            <div class="section-side-note">
+              <span>WHOAMI</span>
+              <p>
+                A curious engineer who likes understanding how the pieces
+                connect.
+              </p>
+            </div>
+          </div>
+          <div class="about-layout">
+            <div class="about-main reveal">
+              <p class="big-copy">
+                I like taking a real problem, breaking it into smaller systems,
+                and turning those systems into something people can use.
+              </p>
+              <p>
+                My hands-on work has covered REST APIs, authentication, database
+                design, responsive frontends and full-stack integration. My
+                current direction is Java Full-Stack development, with Spring
+                Boot as the next major layer I am learning.
+              </p>
+              <div class="quote-line">
+                <span>///</span>Build something useful. Then make it better.
+              </div>
+            </div>
+            <div class="about-facts reveal reveal-delay">
+              <div class="fact-row">
+                <span>BASE</span><strong>THRISSUR, KERALA</strong>
+              </div>
+              <div class="fact-row">
+                <span>EDUCATION</span><strong>B.TECH · CSE</strong>
+              </div>
+              <div class="fact-row">
+                <span>COLLEGE</span><strong>GEC WAYANAD</strong>
+              </div>
+              <div class="fact-row">
+                <span>MODE</span><strong>LEARN / BUILD / SHIP</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="screen section stack-section" id="stack">
+        <div class="container">
+          <div class="section-code reveal">SYS/03 — STACK</div>
+          <div class="section-title-row reveal">
+            <h2>THE TOOLS<br /><span>BEHIND THE BUILD.</span></h2>
+            <div class="section-side-note">
+              <span>ARCHITECTURE</span>
+              <p>Focused enough to build. Flexible enough to keep learning.</p>
+            </div>
+          </div>
+          <div class="stack-architecture">
+            <div class="stack-stage reveal">
+              <div class="arch-node node-java">
+                <b>JAVA</b><small>CORE</small>
+              </div>
+              <div class="arch-line line-one"></div>
+              <div class="arch-node node-api">
+                <b>REST API</b><small>BACKEND</small>
+              </div>
+              <div class="arch-line line-two"></div>
+              <div class="arch-node node-data">
+                <b>POSTGRESQL</b><small>DATA</small>
+              </div>
+              <div class="arch-line line-three"></div>
+              <div class="arch-node node-ui">
+                <b>ANGULAR</b><small>FRONTEND</small>
+              </div>
+              <div class="arch-pulse"></div>
+              <div class="arch-center">BUILD<br /><span>→</span></div>
+            </div>
+            <div class="stack-list reveal reveal-delay">
+              <div class="stack-group">
+                <span>LANGUAGES</span>
+                <p>Java · JavaScript · SQL · Python · C · PHP</p>
+              </div>
+              <div class="stack-group">
+                <span>FRONTEND</span>
+                <p>Angular · HTML5 · CSS3 · Bootstrap · React (Basic)</p>
+              </div>
+              <div class="stack-group">
+                <span>BACKEND / DATA</span>
+                <p>Node.js · Express.js · PostgreSQL · Sequelize · JWT</p>
+              </div>
+              <div class="stack-group">
+                <span>TOOLS</span>
+                <p>Git · GitHub · Postman · VS Code · Linux</p>
+              </div>
+              <div class="stack-group learning">
+                <span>LEARNING NEXT</span>
+                <p>Spring Boot · Advanced Java · Database Design</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="screen section projects-section" id="projects">
+        <div class="container">
+          <div class="section-code reveal">SYS/04 — WORK</div>
+          <div class="section-title-row reveal">
+            <h2>PROJECTS THAT<br /><span>SOLVE SOMETHING.</span></h2>
+            <div class="section-side-note">
+              <span>SELECTED WORK</span>
+              <p>Click a project to inspect the engineering behind it.</p>
+            </div>
+          </div>
+          <div class="project-list">
+            <button
+              class="project-row magnetic project-open"
+              type="button"
+              data-project="task"
+            >
+              <span class="project-index">01</span
+              ><span class="project-info"
+                ><b>TASK MANAGER</b><small>PEAN STACK · LIVE</small></span
+              ><span class="project-visual pv-task" aria-hidden="true"
+                ><i></i><i></i><i></i><i></i></span
+              ><span class="project-arrow"
+                ><i class="fa-solid fa-arrow-up-right"></i
+              ></span>
+            </button>
+            <button
+              class="project-row magnetic project-open"
+              type="button"
+              data-project="campus"
+            >
+              <span class="project-index">02</span
+              ><span class="project-info"
+                ><b>CAMPUS NAVIGATION</b><small>MERN · LEAFLET</small></span
+              ><span class="project-visual pv-map" aria-hidden="true"
+                ><span></span><i></i><i></i></span
+              ><span class="project-arrow"
+                ><i class="fa-solid fa-arrow-up-right"></i
+              ></span>
+            </button>
+            <button
+              class="project-row magnetic project-open"
+              type="button"
+              data-project="ward"
+            >
+              <span class="project-index">03</span
+              ><span class="project-info"
+                ><b>WARDCONNECT</b
+                ><small>DIGITAL PLATFORM · IN PROGRESS</small></span
+              ><span class="project-visual pv-network" aria-hidden="true"
+                ><i></i><i></i><i></i><span></span></span
+              ><span class="project-arrow"
+                ><i class="fa-solid fa-arrow-up-right"></i
+              ></span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="screen section" id="journey">
+        <div class="container">
+          <div class="section-code reveal">SYS/05 — JOURNEY</div>
+          <div class="section-title-row reveal">
+            <h2>HOW I GOT<br /><span>HERE.</span></h2>
+            <div class="section-side-note">
+              <span>LOG</span>
+              <p>
+                The current chapter matters. So does everything that built it.
+              </p>
+            </div>
+          </div>
+          <div class="journey-console">
+            <div class="journey-event reveal">
+              <div class="journey-tag">NOW</div>
+              <div class="journey-body">
+                <span>2026 → PRESENT</span>
+                <h3>Java Full-Stack Training</h3>
+                <p>
+                  Strengthening Java, SQL and full-stack development while
+                  learning Spring Boot and backend architecture.
+                </p>
+              </div>
+            </div>
+            <div class="journey-event reveal reveal-delay">
+              <div class="journey-tag">01</div>
+              <div class="journey-body">
+                <span>2024</span>
+                <h3>PEAN Stack Internship</h3>
+                <p>
+                  Worked with Express.js, Sequelize and REST APIs at Wynd
+                  Technologies Pvt. Ltd., Kozhikode.
+                </p>
+              </div>
+            </div>
+            <div class="journey-event reveal reveal-delay-2">
+              <div class="journey-tag">B.TECH</div>
+              <div class="journey-body">
+                <span>2022 → 2026</span>
+                <h3>Computer Science & Engineering</h3>
+                <p>Government Engineering College, Wayanad · CGPA 7.43</p>
+              </div>
+            </div>
+          </div>
+          <div class="now-panel reveal">
+            <div class="now-head">
+              <span>NOW.RUNNING</span><span>2026</span>
+            </div>
+            <div class="now-grid">
+              <div><b>01</b><strong>JAVA</strong><small>Core + OOP</small></div>
+              <div>
+                <b>02</b><strong>SPRING BOOT</strong><small>Learning</small>
+              </div>
+              <div>
+                <b>03</b><strong>SQL</strong><small>Queries + design</small>
+              </div>
+              <div>
+                <b>04</b><strong>ANGULAR</strong><small>Frontend depth</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="screen section" id="certifications">
+        <div class="container">
+          <div class="section-code reveal">SYS/06 — CREDENTIALS</div>
+          <div class="section-title-row reveal">
+            <h2>SMALL PROOFS.<br /><span>REAL PROGRESS.</span></h2>
+            <div class="section-side-note">
+              <span>LEARNING LOG</span>
+              <p>
+                Certificates are milestones; projects are where the learning
+                gets tested.
+              </p>
+            </div>
+          </div>
+          <div class="cert-strip">
+            <div class="cert-item reveal">
+              <span>01</span><i class="fa-solid fa-code"></i
+              ><b>HTML — BEGINNER</b><small>Infosys</small>
+            </div>
+            <div class="cert-item reveal reveal-delay">
+              <span>02</span><i class="fa-brands fa-js"></i
+              ><b>JAVASCRIPT — BEGINNER</b><small>Infosys</small>
+            </div>
+            <div class="cert-item reveal reveal-delay-2">
+              <span>03</span><i class="fa-brands fa-angular"></i
+              ><b>ANGULAR — BEGINNER</b><small>Infosys</small>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="screen section contact-section" id="contact">
+        <div class="contact-glow" aria-hidden="true"></div>
+        <div class="container">
+          <div class="section-code reveal">SYS/07 — CONTACT</div>
+          <div class="contact-layout">
+            <div class="contact-copy reveal">
+              <p class="mono-eyebrow">FINAL COMMAND</p>
+              <h2>READY TO<br /><span>BUILD?</span></h2>
+              <p>
+                I’m looking for Java / Full-Stack opportunities where I can
+                contribute, learn fast and build things that matter.
+              </p>
+              <div class="contact-buttons">
+                <a class="boot-btn" href="mailto:ranuarshad@gmail.com">
+                  SAY HELLO
+                  <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+                <a
+                  class="ghost-btn"
+                  href="https://www.linkedin.com/in/arshad-ali-1565b8255/"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  LINKEDIN
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+
+                <a
+                  class="boot-btn"
+                  href="./assets/Arshad_Ali_Resume.pdf"
+                  download="Arshad-Ali-Resume.pdf"
+                >
+                  DOWNLOAD RESUME
+                  <i class="fa-solid fa-download"></i>
+                </a>
+              </div>
+            </div>
+            <div class="contact-terminal reveal reveal-delay">
+              <div class="terminal-title">connect.sh</div>
+              <div class="terminal-line"><span>$</span> ping arshad</div>
+              <div class="terminal-result">
+                64 bytes from developer: response ready.
+              </div>
+              <div class="terminal-line"><span>$</span> mail --to</div>
+              <a class="terminal-email" href="mailto:ranuarshad@gmail.com"
+                >ranuarshad@gmail.com</a
+              >
+              <div class="terminal-line"><span>$</span> location</div>
+              <div class="terminal-result">Thrissur, Kerala, India</div>
+              <div class="terminal-line"><span>$</span> status</div>
+              <div class="terminal-status">
+                <i></i> Available for opportunities
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span>ARSHAD.OS / SYSTEM END</span
+        ><span>© <span id="year"></span> ARSHAD ALI</span
+        ><span
+          ><a
+            href="https://github.com/Arshadlii"
+            target="_blank"
+            rel="noreferrer"
+            >GITHUB</a
+          >
+          ·
+          <a
+            href="https://www.linkedin.com/in/arshad-ali-1565b8255/"
+            target="_blank"
+            rel="noreferrer"
+            >LINKEDIN</a
+          ></span
+        >
+      </div>
+    </footer>
+
+    <div class="palette-backdrop" id="palette-backdrop"></div>
+    <div
+      class="command-palette"
+      id="command-palette"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Command palette"
+    >
+      <div class="palette-head">
+        <i class="fa-solid fa-terminal"></i
+        ><input
+          id="command-input"
+          type="text"
+          placeholder="Type a command…"
+          autocomplete="off"
+        /><kbd>ESC</kbd>
+      </div>
+      <div class="palette-items" id="palette-items">
+        <button data-action="projects">
+          <i class="fa-solid fa-folder-open"></i><span>View projects</span
+          ><kbd>↵</kbd></button
+        ><button data-action="about">
+          <i class="fa-solid fa-user"></i><span>About Arshad</span
+          ><kbd>↵</kbd></button
+        ><button data-action="github">
+          <i class="fa-brands fa-github"></i><span>Open GitHub</span
+          ><kbd>↵</kbd></button
+        ><button data-action="linkedin">
+          <i class="fa-brands fa-linkedin"></i><span>Open LinkedIn</span
+          ><kbd>↵</kbd></button
+        ><button data-action="email">
+          <i class="fa-solid fa-envelope"></i><span>Send email</span
+          ><kbd>↵</kbd></button
+        ><button data-action="theme">
+          <i class="fa-solid fa-circle-half-stroke"></i><span>Toggle theme</span
+          ><kbd>↵</kbd>
+        </button>
+      </div>
+      <div class="palette-foot">ARSHAD.OS COMMAND CENTER</div>
     </div>
-  </header>
 
-  <main>
-    <section class="home screen" id="home">
-      <div class="home-scan" aria-hidden="true"></div><div class="home-grid" aria-hidden="true"></div>
-      <div class="container home-inner">
-        <div class="system-label"><span class="live-dot"></span>SYSTEM ONLINE<span class="system-separator">/</span>OPEN TO WORK</div>
-        <div class="home-grid-layout">
-          <div class="home-copy reveal">
-            <p class="mono-eyebrow">USER: ARSHAD ALI</p>
-            <h1>JAVA<span>FULL-STACK</span>DEVELOPER.</h1>
-            <p class="home-intro">I build practical web applications with clean backend logic, useful interfaces and databases that actually make sense.</p>
-            <div class="home-actions">
-              <a class="boot-btn magnetic" href="#projects" data-cursor="explore"><span class="boot-btn-key">01</span>EXPLORE WORK<i class="fa-solid fa-arrow-right"></i></a>
-              <a class="ghost-btn magnetic" href="#contact" data-cursor="hello">CONTACT<i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-            </div>
-            <div class="home-links">
-              <a href="https://github.com/Arshadlii" target="_blank" rel="noreferrer" class="inline-link magnetic"><i class="fa-brands fa-github"></i>GITHUB</a>
-              <a href="https://www.linkedin.com/in/arshad-ali-1565b8255/" target="_blank" rel="noreferrer" class="inline-link magnetic"><i class="fa-brands fa-linkedin-in"></i>LINKEDIN</a>
-              <a href="mailto:ranuarshad@gmail.com" class="inline-link magnetic"><i class="fa-solid fa-envelope"></i>EMAIL</a>
-            </div>
-          </div>
-
-          <div class="system-console reveal reveal-delay" id="console">
-            <div class="console-head"><div class="console-tabs"><span class="active">ARSHAD.OS</span><span>STATUS</span></div><div class="console-time" id="console-time">--:--:--</div></div>
-            <div class="console-main">
-              <p class="console-command"><span>$</span> system --status</p>
-              <div class="status-block">
-                <div class="status-row"><span class="label">ROLE</span><strong>JAVA FULL-STACK</strong></div>
-                <div class="status-row"><span class="label">LOCATION</span><strong>KERALA, INDIA</strong></div>
-                <div class="status-row"><span class="label">FOCUS</span><strong>JAVA · APIs · SQL</strong></div>
-              </div>
-              <p class="console-command"><span>$</span> stack --active</p>
-              <div class="meter-list">
-                <div class="meter-row"><span>JAVA</span><div class="meter"><i style="width:88%"></i></div><b>88</b></div>
-                <div class="meter-row"><span>ANGULAR</span><div class="meter"><i style="width:82%"></i></div><b>82</b></div>
-                <div class="meter-row"><span>POSTGRESQL</span><div class="meter"><i style="width:84%"></i></div><b>84</b></div>
-                <div class="meter-row"><span>NODE.JS</span><div class="meter"><i style="width:80%"></i></div><b>80</b></div>
-              </div>
-              <p class="console-command"><span>$</span> build --message</p>
-              <div class="console-message"><span class="cursor-block"></span> ideas → working software</div>
-            </div>
-            <div class="console-footer"><span>03 PROJECTS</span><span>01 INTERNSHIP</span><span>B.TECH CSE</span></div>
-          </div>
-        </div>
+    <div class="inspector-backdrop" id="inspector-backdrop"></div>
+    <aside
+      class="inspector"
+      id="inspector"
+      aria-hidden="true"
+      aria-label="Project details"
+    >
+      <div class="inspector-head">
+        <span id="inspector-kicker">PROJECT</span
+        ><button
+          id="inspector-close"
+          class="close-btn magnetic"
+          type="button"
+          aria-label="Close project details"
+        >
+          <i class="fa-solid fa-xmark"></i>
+        </button>
       </div>
-      <a href="#about" class="scroll-marker magnetic"><span>SCROLL</span><i class="fa-solid fa-arrow-down"></i></a>
-   
-    </section>
+      <div class="inspector-body" id="inspector-body"></div>
+    </aside>
 
-    <section class="screen section" id="about">
-      <div class="container">
-        <div class="section-code reveal">SYS/02 — IDENTITY</div>
-        <div class="section-title-row reveal"><h2>NOT JUST<br><span>A DEVELOPER.</span></h2><div class="section-side-note"><span>WHOAMI</span><p>A curious engineer who likes understanding how the pieces connect.</p></div></div>
-        <div class="about-layout">
-          <div class="about-main reveal"><p class="big-copy">I like taking a real problem, breaking it into smaller systems, and turning those systems into something people can use.</p><p>My hands-on work has covered REST APIs, authentication, database design, responsive frontends and full-stack integration. My current direction is Java Full-Stack development, with Spring Boot as the next major layer I am learning.</p><div class="quote-line"><span>///</span>Build something useful. Then make it better.</div></div>
-          <div class="about-facts reveal reveal-delay"><div class="fact-row"><span>BASE</span><strong>THRISSUR, KERALA</strong></div><div class="fact-row"><span>EDUCATION</span><strong>B.TECH · CSE</strong></div><div class="fact-row"><span>COLLEGE</span><strong>GEC WAYANAD</strong></div><div class="fact-row"><span>MODE</span><strong>LEARN / BUILD / SHIP</strong></div></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="screen section stack-section" id="stack">
-      <div class="container">
-        <div class="section-code reveal">SYS/03 — STACK</div>
-        <div class="section-title-row reveal"><h2>THE TOOLS<br><span>BEHIND THE BUILD.</span></h2><div class="section-side-note"><span>ARCHITECTURE</span><p>Focused enough to build. Flexible enough to keep learning.</p></div></div>
-        <div class="stack-architecture">
-          <div class="stack-stage reveal">
-            <div class="arch-node node-java"><b>JAVA</b><small>CORE</small></div><div class="arch-line line-one"></div>
-            <div class="arch-node node-api"><b>REST API</b><small>BACKEND</small></div><div class="arch-line line-two"></div>
-            <div class="arch-node node-data"><b>POSTGRESQL</b><small>DATA</small></div><div class="arch-line line-three"></div>
-            <div class="arch-node node-ui"><b>ANGULAR</b><small>FRONTEND</small></div>
-            <div class="arch-pulse"></div><div class="arch-center">BUILD<br><span>→</span></div>
-          </div>
-          <div class="stack-list reveal reveal-delay">
-            <div class="stack-group"><span>LANGUAGES</span><p>Java · JavaScript · SQL · Python · C · PHP</p></div>
-            <div class="stack-group"><span>FRONTEND</span><p>Angular · HTML5 · CSS3 · Bootstrap · React (Basic)</p></div>
-            <div class="stack-group"><span>BACKEND / DATA</span><p>Node.js · Express.js · PostgreSQL · Sequelize · JWT</p></div>
-            <div class="stack-group"><span>TOOLS</span><p>Git · GitHub · Postman · VS Code · Linux</p></div>
-            <div class="stack-group learning"><span>LEARNING NEXT</span><p>Spring Boot · Advanced Java · Database Design</p></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="screen section projects-section" id="projects">
-      <div class="container">
-        <div class="section-code reveal">SYS/04 — WORK</div>
-        <div class="section-title-row reveal"><h2>PROJECTS THAT<br><span>SOLVE SOMETHING.</span></h2><div class="section-side-note"><span>SELECTED WORK</span><p>Click a project to inspect the engineering behind it.</p></div></div>
-        <div class="project-list">
-          <button class="project-row magnetic project-open" type="button" data-project="task"><span class="project-index">01</span><span class="project-info"><b>TASK MANAGER</b><small>PEAN STACK · LIVE</small></span><span class="project-visual pv-task" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="project-arrow"><i class="fa-solid fa-arrow-up-right"></i></span></button>
-          <button class="project-row magnetic project-open" type="button" data-project="campus"><span class="project-index">02</span><span class="project-info"><b>CAMPUS NAVIGATION</b><small>MERN · LEAFLET</small></span><span class="project-visual pv-map" aria-hidden="true"><span></span><i></i><i></i></span><span class="project-arrow"><i class="fa-solid fa-arrow-up-right"></i></span></button>
-          <button class="project-row magnetic project-open" type="button" data-project="ward"><span class="project-index">03</span><span class="project-info"><b>WARDCONNECT</b><small>DIGITAL PLATFORM · IN PROGRESS</small></span><span class="project-visual pv-network" aria-hidden="true"><i></i><i></i><i></i><span></span></span><span class="project-arrow"><i class="fa-solid fa-arrow-up-right"></i></span></button>
-        </div>
-      </div>
-    </section>
-
-    <section class="screen section" id="journey">
-      <div class="container">
-        <div class="section-code reveal">SYS/05 — JOURNEY</div>
-        <div class="section-title-row reveal"><h2>HOW I GOT<br><span>HERE.</span></h2><div class="section-side-note"><span>LOG</span><p>The current chapter matters. So does everything that built it.</p></div></div>
-        <div class="journey-console">
-          <div class="journey-event reveal"><div class="journey-tag">NOW</div><div class="journey-body"><span>2026 → PRESENT</span><h3>Java Full-Stack Training</h3><p>Strengthening Java, SQL and full-stack development while learning Spring Boot and backend architecture.</p></div></div>
-          <div class="journey-event reveal reveal-delay"><div class="journey-tag">01</div><div class="journey-body"><span>2024</span><h3>PEAN Stack Internship</h3><p>Worked with Express.js, Sequelize and REST APIs at Wynd Technologies Pvt. Ltd., Kozhikode.</p></div></div>
-          <div class="journey-event reveal reveal-delay-2"><div class="journey-tag">B.TECH</div><div class="journey-body"><span>2022 → 2026</span><h3>Computer Science & Engineering</h3><p>Government Engineering College, Wayanad · CGPA 7.43</p></div></div>
-        </div>
-        <div class="now-panel reveal"><div class="now-head"><span>NOW.RUNNING</span><span>2026</span></div><div class="now-grid"><div><b>01</b><strong>JAVA</strong><small>Core + OOP</small></div><div><b>02</b><strong>SPRING BOOT</strong><small>Learning</small></div><div><b>03</b><strong>SQL</strong><small>Queries + design</small></div><div><b>04</b><strong>ANGULAR</strong><small>Frontend depth</small></div></div></div>
-      </div>
-    </section>
-
-    <section class="screen section" id="certifications">
-      <div class="container">
-        <div class="section-code reveal">SYS/06 — CREDENTIALS</div>
-        <div class="section-title-row reveal"><h2>SMALL PROOFS.<br><span>REAL PROGRESS.</span></h2><div class="section-side-note"><span>LEARNING LOG</span><p>Certificates are milestones; projects are where the learning gets tested.</p></div></div>
-        <div class="cert-strip"><div class="cert-item reveal"><span>01</span><i class="fa-solid fa-code"></i><b>HTML — BEGINNER</b><small>Infosys</small></div><div class="cert-item reveal reveal-delay"><span>02</span><i class="fa-brands fa-js"></i><b>JAVASCRIPT — BEGINNER</b><small>Infosys</small></div><div class="cert-item reveal reveal-delay-2"><span>03</span><i class="fa-brands fa-angular"></i><b>ANGULAR — BEGINNER</b><small>Infosys</small></div></div>
-      </div>
-    </section>
-
-    <section class="screen section contact-section" id="contact">
-      <div class="contact-glow" aria-hidden="true"></div>
-      <div class="container">
-        <div class="section-code reveal">SYS/07 — CONTACT</div>
-        <div class="contact-layout">
-          <div class="contact-copy reveal"><p class="mono-eyebrow">FINAL COMMAND</p><h2>READY TO<br><span>BUILD?</span></h2><p>I’m looking for Java / Full-Stack opportunities where I can contribute, learn fast and build things that matter.</p><div class="contact-buttons"><a class="boot-btn magnetic" href="mailto:ranuarshad@gmail.com" data-cursor="email">SAY HELLO <i class="fa-solid fa-arrow-right"></i></a><a class="ghost-btn magnetic" href="https://www.linkedin.com/in/arshad-ali-1565b8255/" target="_blank" rel="noreferrer">LINKEDIN <i class="fa-brands fa-linkedin-in"></i></a></div></div>
-          <div class="contact-terminal reveal reveal-delay"><div class="terminal-title">connect.sh</div><div class="terminal-line"><span>$</span> ping arshad</div><div class="terminal-result">64 bytes from developer: response ready.</div><div class="terminal-line"><span>$</span> mail --to</div><a class="terminal-email" href="mailto:ranuarshad@gmail.com">ranuarshad@gmail.com</a><div class="terminal-line"><span>$</span> location</div><div class="terminal-result">Thrissur, Kerala, India</div><div class="terminal-line"><span>$</span> status</div><div class="terminal-status"><i></i> Available for opportunities</div></div>
-        </div>
-        <div>          <a href="./assets/Arshad_Ali_Resume.pdf"
-   class="boot-btn magnetic"
-   download="Arshad-Ali-Resume.pdf">
-    DOWNLOAD RESUME
-    <i class="fa-solid fa-download"></i>
-</a></div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer"><div class="container footer-inner"><span>ARSHAD.OS / SYSTEM END</span><span>© <span id="year"></span> ARSHAD ALI</span><span><a href="https://github.com/Arshadlii" target="_blank" rel="noreferrer">GITHUB</a> · <a href="https://www.linkedin.com/in/arshad-ali-1565b8255/" target="_blank" rel="noreferrer">LINKEDIN</a></span></div></footer>
-
-  <div class="palette-backdrop" id="palette-backdrop"></div>
-  <div class="command-palette" id="command-palette" role="dialog" aria-modal="true" aria-label="Command palette"><div class="palette-head"><i class="fa-solid fa-terminal"></i><input id="command-input" type="text" placeholder="Type a command…" autocomplete="off"><kbd>ESC</kbd></div><div class="palette-items" id="palette-items"><button data-action="projects"><i class="fa-solid fa-folder-open"></i><span>View projects</span><kbd>↵</kbd></button><button data-action="about"><i class="fa-solid fa-user"></i><span>About Arshad</span><kbd>↵</kbd></button><button data-action="github"><i class="fa-brands fa-github"></i><span>Open GitHub</span><kbd>↵</kbd></button><button data-action="linkedin"><i class="fa-brands fa-linkedin"></i><span>Open LinkedIn</span><kbd>↵</kbd></button><button data-action="email"><i class="fa-solid fa-envelope"></i><span>Send email</span><kbd>↵</kbd></button><button data-action="theme"><i class="fa-solid fa-circle-half-stroke"></i><span>Toggle theme</span><kbd>↵</kbd></button></div><div class="palette-foot">ARSHAD.OS COMMAND CENTER</div></div>
-
-  <div class="inspector-backdrop" id="inspector-backdrop"></div>
-  <aside class="inspector" id="inspector" aria-hidden="true" aria-label="Project details"><div class="inspector-head"><span id="inspector-kicker">PROJECT</span><button id="inspector-close" class="close-btn magnetic" type="button" aria-label="Close project details"><i class="fa-solid fa-xmark"></i></button></div><div class="inspector-body" id="inspector-body"></div></aside>
-
-  <button class="floating-command magnetic" id="floating-command" type="button" aria-label="Open command palette"><i class="fa-solid fa-terminal"></i><span>⌘ K</span></button>
-  <script src="script.js"></script>
-</body>
+    <button
+      class="floating-command magnetic"
+      id="floating-command"
+      type="button"
+      aria-label="Open command palette"
+    >
+      <i class="fa-solid fa-terminal"></i><span>⌘ K</span>
+    </button>
+    <script src="script.js"></script>
+  </body>
 </html>
